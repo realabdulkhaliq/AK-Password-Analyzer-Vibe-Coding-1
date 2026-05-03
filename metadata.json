@@ -1,0 +1,6 @@
+{
+  "name": "Password Behavior Analyzer",
+  "description": "An advanced security tool that evaluates password strength, detects behavioral patterns, and simulates brute-force attacks with visual insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
